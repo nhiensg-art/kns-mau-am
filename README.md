@@ -3,12 +3,14 @@
 Website tư vấn giống hệt KẾT NỐI SỐ: cùng giao diện, sản phẩm Viettel, bảng giá niêm yết, bài viết, video.
 Chỉ thay điện thoại, email, Tammi, mã QR, ảnh, địa bàn của anh chị. Trang nằm trong tài khoản GitHub của anh chị, miễn phí.
 
+**Hướng dẫn có hình từng bước (PDF):** [HUONG-DAN-AM.pdf](HUONG-DAN-AM.pdf). Phiếu điền thông tin: https://ketnoiso.online/mau-am/
+
 ## Làm một lần (khoảng 10 phút, trên máy tính)
 
 1. Bấm nút xanh **Use this template** → **Create a new repository**.
 2. **Repository name**: ghi đúng `tên-tài-khoản.github.io` (ví dụ tài khoản `gpslongthanh` thì ghi `gpslongthanh.github.io`). Chọn **Public** → **Create repository**.
 3. Trong kho vừa tạo: **Settings** → **Pages** → **Source**: chọn **GitHub Actions**.
-4. Mở trang **Phiếu thông tin AM** (link kênh gửi), điền điện thoại, email, Tammi, địa bàn, chọn ảnh QR Tammi (bắt buộc) và ảnh chân dung (không bắt buộc), bấm **Tải tệp hồ sơ**.
+4. Mở phiếu https://ketnoiso.online/mau-am/, điền điện thoại, email, Tammi, địa bàn, chọn ảnh QR Tammi (bắt buộc) và ảnh chân dung (không bắt buộc), bấm **Tải tệp hồ sơ**.
 5. Trong kho: **Add file** → **Upload files** → kéo tệp `ho-so-am.json` vào → **Commit changes**.
 6. Chờ 2–3 phút (thẻ **Actions**, dấu tích xanh là xong). Mở `https://tên-tài-khoản.github.io`.
 
