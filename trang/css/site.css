@@ -926,8 +926,8 @@ body{padding-bottom:0}
 .kh-mo{color:var(--than);font-size:16px;margin-top:6px;max-width:34em}
 .kh-nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .kh-anh{margin:0;display:flex;flex-direction:column;align-items:center;align-self:end;min-width:0}
-.kh-khung{position:relative;display:block;line-height:0}
-.kh-khung img{position:relative;z-index:2;display:block;height:min(500px,44vw);width:auto;max-width:none}
+.kh-khung{position:relative;display:block;line-height:0;max-width:100%}
+.kh-khung img{position:relative;z-index:2;display:block;height:min(500px,44vw);width:auto;max-width:100%;object-fit:cover;object-position:50% 15%}
 .kh-san{position:absolute;inset:0;z-index:1}
 .kh-san i{position:absolute;display:block;border-radius:18%;transform:rotateX(58deg) rotateZ(45deg)}
 .kh-san i:nth-child(1){width:96%;aspect-ratio:1;left:2%;bottom:-40%;background:linear-gradient(135deg,var(--do),var(--do-dam));box-shadow:0 18px 0 #8E0020,0 40px 60px rgba(238,0,51,.25)}
